@@ -1,0 +1,2 @@
+# FastDB
+FastDB for CsGo
